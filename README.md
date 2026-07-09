@@ -1,4 +1,4 @@
-# Henrique "Zambo" Zambonin 👋
+# Henrique Zambonin
 
 **Frontend Developer** | Coding since the time we needed hacks like [iepngfix.htc](http://www.twinhelix.com) to make PNG work in IE5 (thanks Angus!), now building with React & TypeScript
 
