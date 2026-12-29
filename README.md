@@ -1,47 +1,31 @@
-# Henrique Zambonin
+# Henrique "Zambo" Zambonin 👋
 
-**Frontend Developer** | Coding since the time we needed hacks like [iepngfix.htc](http://www.twinhelix.com) to make PNG work in IE5 (thanks Angus!), now building with React & TypeScript
+**Staff Software Engineer** at TELUS Digital | Full-stack, with deep frontend roots
 
-🌍 🇧🇷🇮🇹 Brazilian & Italian Citizen | No EU visa sponsorship required | Remote-first for 9+ years
+Coding since we needed hacks like [iepngfix.htc](http://www.twinhelix.com) to make PNGs work in IE5 (thanks Angus!). These days I work from React and TypeScript down to the cloud platforms and pipelines underneath.
 
 ## About
 
-I've been building web applications and solving technical problems for many years. Recently left my role as co-founder and lead developer at a digital agency because I realized what I actually want to do is code full-time rather than split my time between technical and business responsibilities.
+I like ambiguous problems: working out what actually needs building, setting a direction, and leaving behind something a team can run without me.
 
-Whether it's crafting pixel-perfect user interfaces, carefully leveraging browser events to capture the right analytics data, or building custom dashboards that actually make sense, I'm happiest when I can dive into pure technical challenges. My wife (a PhD environmental engineer) calls what I do "staring at colorful letter soup." She's... probably not wrong. Here's [my nvim config](https://github.com/zambo/dotfiles/tree/main/nvim/.config/nvim) so you can judge for yourself.
+Before this I spent eight years co-running a digital agency, and a few more in web analytics and growth. I came back to engineering full-time because solving problems with code is what I've always enjoyed most.
 
-Nowadays I write mainly React with TypeScript, but I'm comfortable with other stacks as well. I know CSS almost inside and out[^1], which is probably why I'm obsessed with getting those pixel-perfect interfaces just right.
+My wife (a PhD environmental engineer) calls what I do "staring at colorful letter soup." She's... probably not wrong. Here's [my nvim config](https://github.com/zambo/dotfiles/tree/main/nvim/.config/nvim) so you can judge for yourself.
 
-[^1]: Thanks to my Internet Explorer vs Firefox days, back when Chrome hadn't been born yet, Firebug, and the most insane cross-browser bugs I've seen back then.
+## What I'm into
 
-**Tech Stack**: React • TypeScript • Next.js • Vitest/Jest • Unit & E2E Testing • Google Analytics/GTM • Performance Optimization
+- **Frontend:** React, TypeScript and Next.js. I know CSS almost inside and out[^1]
+- **Platform & delivery:** Google Cloud, Kubernetes, Terraform, and CI/CD that makes releases boring
+- **Agentic engineering:** agent loops, MCP tooling, and evals to check they actually work
 
-📍 *Currently based in Porto Alegre, seeking new opportunities*
+Away from work: running D&D games, hosting board game nights, building [tiny keyboards](https://github.com/zambo/zmk-config), and being Phoebe & Joy's human 🐾
 
-<!--START_SECTION:activity-->
+📍 Porto Alegre, Brazil 🇧🇷🇮🇹
+
+[^1]: Thanks to my Internet Explorer vs Firefox days, before Chrome was born, with Firebug and the most insane cross-browser bugs I've ever seen.
+
 ![Top Languages](https://zambo-git-stats.vercel.app/api/top-langs/?username=zambo&layout=compact&count_private=true&theme=dark&cache_seconds=180)
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=zambo&theme=react-dark)
 
-<!-- ![Profile Views](https://komarev.com/ghpvc/?username=zambo&color=brightgreen) -->
-<!--END_SECTION:activity-->
-
-## 📊 A Note on My Contributions
-- Majority of my work lives in private repositories (NDAs)
-- Active across GitHub, Bitbucket, and client Git servers
-- Happy to discuss architectural patterns and solutions in detail
-
-<!--
-**zambo/zambo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Most of my work lives in private repositories.</sub>
